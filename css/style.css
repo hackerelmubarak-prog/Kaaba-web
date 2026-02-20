@@ -1,0 +1,55 @@
+.img-fluid{
+    width: 1150pc;
+    height:530px;
+}
+body{
+    background-color: rgb(170, 170, 170);
+}
+.op{
+    text-align: center;
+    margin-top: 30px;
+    
+}
+.footer h1 {
+  text-align: center;
+  font-size: 30px;
+  font-family: serif;
+    color: blue;
+}
+/* footer p */
+.footer p {
+  text-align: right;
+  font-size: 20px;
+  font-family: serif;
+  margin-top: 50px;
+  color: blue;
+}
+.footer2 p{
+    color: aqua;
+  font-size: 20px;
+  font-family:'Times New Roman', Times, serif;
+  margin-top: 50px;
+}
+.footer2 img{
+    width: 200px;
+    height: 200px;
+margin-left: 400px;
+}
+/* footer section */
+.footer-section{
+    background-color:rgb(50, 50, 50);
+    height: 900px;
+}
+
+.footer9{
+button {
+  background-color: #f2f7fa;
+  width: 100px;
+  height: 30px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  transition-duration: 700ms;
+}}
